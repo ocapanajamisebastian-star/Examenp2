@@ -61,9 +61,7 @@ label {
   font-size: .85rem;
   color: var(--muted);
 }
-#listaNodos {
-  display: none;
-}
+
 input[type=text], input[type=number], select {
   font: inherit; color: var(--ink); background: var(--surface);
   border: 1px solid var(--line); border-radius: 6px; padding: 9px 10px; min-width: 130px;

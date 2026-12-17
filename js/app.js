@@ -157,7 +157,7 @@ function calcular() {
   var nombres = mejor.camino.map(function (i) { return nodos[i]; });
   var total = Math.round(mejor.total * 100) / 100;
 
-  mr.textContent = "Mejor ruta: " + nombres.join(" → ") + " Distancia total: " + total;
+  mr.textContent = "Mejor ruta: " + nombres.join(" → ") + " Distancia total: " + total+"KM";
 }
 
 /* ---------- Pantalla ---------- */
