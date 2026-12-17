@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+      <header>
+        <div class="titulo">
+            <h1>Examen</h1>
+             <section class="card">
+            <h2>ingreso de Nodos</h2>
+            <label>Nombre del nodo </label>
+            <input type="text" id="Nodo" maxlength="20" placeholder="Ej: Quito">
+            <div class="centrar"><button id="btnNodo">Agregar nodo</button></div>
+            </div>
+            <div class="chips" id="listaNodos"></div>
+        </section>
+        </div>
+    </header>
+    <main>
+ <section class="card">
+  <h2>2. Distancias</h2>
+
+  <div class="fila">
+        <label>Origen <select id="selA"></select></label>
+        <label>Destino <select id="selB"></select></label>
+        
+    </div>
+        <div class="centrar">
+                <label>Distancia <input type="number" id="kilometro" step="any" placeholder="Ej: 120"></label>
+            </div>
+    <div class="centrar">
+        <button id="btnConexion">Agregar distancia</button>
+    </div>
+
+    <p class="aviso" id="avisoConexion"></p>
+</section>
+   <section class="card">
+    <h2>3. Consultas</h2>
+    <div class="consulta">
+        <div class="fila">
+          <label>Desde <select id="Desde"></select></label>
+          <label>Hasta <select id="Hasta"></select></label>
+        </div>
+        <div class="botones">
+          <button id="btncalcular" class="sec">Calcular</button>
+            <div class="resultado" id="resultado">El resultado aparecerá aquí.</div>
+        <p id="RD"></p>
+        <p id="MR"></p>
+        </div>
+      
+    </div>
+  </section>
+    </main>
+    <footer>
+       
+    </footer>
+</body>
+</html>
